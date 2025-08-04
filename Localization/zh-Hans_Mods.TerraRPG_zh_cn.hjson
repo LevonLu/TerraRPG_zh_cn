@@ -1,0 +1,306 @@
+Keybinds: {
+	// "First Ability. Not avaiable yet.DisplayName": First Ability.
+	// "Second Ability. Not avaiable yet.DisplayName": Second Ability.
+	// "Third Ability. Not avaiable yet.DisplayName": Third Ability.
+
+	Mods: {
+		TerraRPG: {
+			Config_1Ab: {
+				// $parentVal: First Ability
+				// DisplayName: First Ability
+			}
+
+			Config_2Ab: {
+				// $parentVal: Second Ability
+				// DisplayName: Second Ability
+			}
+
+			Config_3Ab: {
+				// $parentVal: Third Ability
+				// DisplayName: Third Ability
+			}
+		}
+	}
+}
+
+Items: {
+	BarbarianEmblemRPG: {
+		// DisplayName: Barbarian Emblem
+		// Tooltip: ""
+	}
+
+	BloodMageEmblemRPG: {
+		// DisplayName: Blood Mage Emblem
+		// Tooltip: ""
+	}
+
+	MageEmblemRPG: {
+		// DisplayName: Mage Emblem
+		// Tooltip: ""
+	}
+
+	NinjaEmblemRPG: {
+		// DisplayName: Ninja Emblem
+		// Tooltip: ""
+	}
+
+	PaladinEmblemRPG: {
+		// DisplayName: Paladin Emblem
+		// Tooltip: ""
+	}
+
+	PapyrusStatus: {
+		// DisplayName: Papyrus Status
+		// Tooltip: ""
+	}
+
+	ShooterEmblemRPG: {
+		// DisplayName: Shooter Emblem
+		// Tooltip: ""
+	}
+
+	SummonerEmblemRPG: {
+		// DisplayName: Summoner Emblem
+		// Tooltip: ""
+	}
+
+	TankEmblemRPG: {
+		// DisplayName: Tank Emblem
+		// Tooltip: ""
+	}
+
+	WarriorEmblemRPG: {
+		// DisplayName: 战士徽章
+		// Tooltip: ""
+	}
+
+	WitchEmblemRPG: {
+		// DisplayName: Witch Emblem
+		// Tooltip: ""
+	}
+
+	StartBag: {
+		// DisplayName: Start Bag
+		// Tooltip: ""
+	}
+
+	FixedXPPotion: {
+		// DisplayName: Fixed XP Potion
+		// Tooltip: ""
+	}
+
+	FixedXPPotion2: {
+		// DisplayName: Fixed X P Potion2
+		// Tooltip: ""
+	}
+
+	ADMIN_POTION: {
+		// DisplayName: A D M I N_ P O T I O N
+		// Tooltip: ""
+	}
+}
+
+TankEmblemRPG: {
+	// Def+: Defense increased by
+	// KnockImu: Knocknack immunity
+	// MaxHP+: Max life increased by
+	// DamageReduc: Damage reduction increased by
+	// MoveSp-50%: Move speed decreased in 50%
+	// And&: and max defense increased
+	// %MDef: %
+	// AB1: Obtain a powerful thorns with damage increased by level
+	// AB2: Become 50% slower to regen
+	// AB22: of life per second
+	// AB3: You become invincible
+}
+
+ShooterEmblemRPG: {
+	// Damage+: Ranged Damage increased by
+	// 20Bullet: 20% chance to not consume ammo
+	// BulletDamage: Bullet ammo weapons damage increased by
+	// ScopeVision: You have scope vision(Press down 3 times)
+	// -15Endurance: Receive 15% more damage
+	// AB1: Each second a bullet will freeze the target for a short time
+	// AB2: Decreases highly the probability to consume ammo
+	// AB3: Your ranged attack speed is increased by
+	// AB33: %, but you got stuck at same position
+}
+
+SummonerEmblemRPG: {
+	// MaxMinion: Increase max number of minion by
+	// SummonDamage: Increase summon damage by
+	// WhipRange: Increase whip range by
+	// MaxMana: Increase max mana by
+	// -25Life: Max life reduced by 15%
+	// AB1: Can auto swing weapons, and your whip range and attack speed is increased by
+	// AB2: Receive immunity each 5 seconds for
+	// AB22: seconds based on current summoned minions
+	// AB3: Based on current summoned minions you receive +
+	// AB33: of defense and life regen per second
+}
+
+WarriorEmblemRPG: {
+	// MeleeDamage: 近战伤害增加
+	// Defense+: Defense increased by
+	// Life+: Max life increased by
+	// DontDamage: Other weapons don't deal damage, only melee
+	// AB1: The enemy you hit will paralyzed for 10 seconds, and you can only apply one enemy per time
+	// AB2: Confuse a hit enemy for 5 seconds and reduce its defense by
+	// AB22: each 10 seconds
+	// AB3: Every hit you receive will increase +10% of melee damage and every hit you deal will increase +0.5% of melee damage
+}
+
+MageEmblemRPG: {
+	// MagicDamage: Magic damage increased by
+	// ManaDelay: Reduce the mana regeneration delay when higher your level
+	// ManaCost: Mana Cost reduced by
+	// ManaMax: Max Mana increased by
+	// -25Life: Max Life reduced by 15%
+	// AB1: When consume mana, +
+	// AB11: of extra mana is consumed to heal
+	// AB111: of life
+	// AB2: Every enemy killed regen +
+	// AB22: of mana
+	// AB3: Each 5 seconds your next magic damage will deal 10X more damage
+}
+
+NinjaEmblemRPG: {
+	// Dash: Can dash and when higher level, minor delay
+	// Move+AtkSPeed: Move speed and attack speed increase by
+	// AtkCrit+: Melee and thrower damage receive +
+	// AtkCrit++: % of critical chance
+	// DefHalf: Defense is halved
+	// AB1: A smoke cover your position and you teleport where is aiming
+	// AB2: Become invisible, and the enemies rarely approach near you
+	// AB3: Melee and thrower damage and your critical chance is increaded by
+}
+
+BloodMageEmblemRPG: {
+	// BloodHeal: Heal
+	// BloodHeal2: % based at max life from enemy killed with magic
+	// MagicDamage: Magic damage is increased by 1% per each 10 max life you have, total +
+	// MaxMana: Max mana increased by
+	// -30Life: Max life reduced by 25%
+	// AB1: Double the heal skill effect when killing an enemy
+	// AB2: Start to consume
+	// AB22: of life to regen
+	// AB222: of mana per second
+	// AB3: Max life is multiplied by
+}
+
+PaladinEmblemRPG: {
+	// MaxMana: Max mana is increased by
+	// Melee+Magic: Melee and magic damage increased by
+	// DefMag: Defense is increased, based on max mana, is increased by
+	// Endurance: Damage reduction is increased by
+	// LowManaRegen: Mana regen too much slow
+	// AB1: Consume all actual mana to instantaneous heal
+	// AB11: of your life
+	// AB2: Convert all your current mana receiving
+	// AB22: into defense
+	// AB3: Consume all max mana to double max life and regen 5 of mana per second
+	// NoMana: Not enough Mana!
+	// LifeFull: Life is full
+}
+
+BarbarianEmblemRPG: {
+	// MaxLife: Max life increase by
+	// MeleeDamage: Melee weaons damage increased by
+	// LifeRegen: Your life regen is increased by
+	// LifeRegen2: per second
+	// MoreHitSec: All skills will keep for a half more second when you got hit
+	// -50Endu: Receive +50% more damage
+	// AB1: Increase height jump, fall speed and move speed by
+	// AB11: and don't receive fall damage
+	// AB2: Increase attack speed by
+	// AB3: You obtain +1% of damage reduction for each  1% of life lost, total
+}
+
+Config: {
+	XPBase: {
+		// Label: Base Xp
+		/* Tooltip:
+			'''
+			Defines the base XP necessary
+			(Default: 150)
+			''' */
+	}
+}
+
+Buffs: {
+	Skil01CoolDownDeBuff: {
+		// DisplayName: First ability cooldown debuff
+		// Description: You can't use your first ability
+	}
+
+	Skil02CoolDownDeBuff: {
+		// DisplayName: Second ability cooldown debuff
+		// Description: You can't use your second ability
+	}
+
+	Skil03CoolDownDeBuff: {
+		// DisplayName: Third ability cooldown debuff
+		// Description: You can't use your third ability
+	}
+
+	XPFixed: {
+		// DisplayName: XP Fixed
+		// Description: Very fast
+	}
+
+	WarriorHitDebuff: {
+		// DisplayName: Warrior Hit Debuff
+		// Description: Mods.TerraRPG.Buffs.WarriorHitDebuff.Description
+	}
+
+	WarrriorStopEnemy: {
+		// DisplayName: Warrrior Stop Enemy
+		// Description: Mods.TerraRPG.Buffs.WarrriorStopEnemy.Description
+	}
+
+	WarrriorConfuseEnemy: {
+		// DisplayName: Warrrior Confuse Enemy
+		// Description: Mods.TerraRPG.Buffs.WarrriorConfuseEnemy.Description
+	}
+}
+
+#General
+
+// ClasseLevel: Level Class:
+// Duration: Duration:
+// Cooldown: Cooldown:
+// 1Minute: 1 minute
+// 3Minute: 3 minutes
+// 5Minute: 5 minutes
+// Secs: seconds
+// ActualXP: Current XP:
+// NextXP: Next XP:
+// FSK1: 1º Skill:
+// SSK2: 2º Skill:
+// TSK3: 3º Skill:
+// Insta: Instantaneous
+// AB1ON: First Ability ON!
+// AB2ON: Second Ability ON!
+// AB3ON: Third Ability ON!
+// AB1READY: First Ability Ready!
+// AB2READY: Second Ability Ready!
+// AB3READY: Third Ability Ready!
+// AB1OUT: First Ability Out!
+// AB2OUT: Second Ability Out!
+// AB3OUT: Third Ability Out!
+// ScopeVisionesON: Scope Vision ON!
+// ScopeVisionesOFF: Scope Vision OFF!
+
+Configs: {
+	TerraSConfig: {
+		// DisplayName: TerraRPG 配置
+
+		EnableSummonerRecipe: {
+			// Label: Enable Summoner Recipe
+			// Tooltip: ""
+		}
+	}
+}
+
+// JustSay_Class: Class
+// JustSay_Artefact: Artefact

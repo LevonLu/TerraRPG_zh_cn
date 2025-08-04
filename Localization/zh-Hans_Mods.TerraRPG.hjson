@@ -1,0 +1,311 @@
+Keybinds: {
+	"First Ability. Not avaiable yet.DisplayName": 1技能.
+	"Second Ability. Not avaiable yet.DisplayName": 2技能.
+	"Third Ability. Not avaiable yet.DisplayName": 3技能.
+
+	Mods: {
+		TerraRPG: {
+			Config_1Ab: {
+				$parentVal: First Ability
+				DisplayName: 1技能
+			}
+
+			Config_2Ab: {
+				$parentVal: Second Ability
+				DisplayName: 2技能
+			}
+
+			Config_3Ab: {
+				$parentVal: Third Ability
+				DisplayName: 3技能
+			}
+		}
+	}
+}
+
+Items: {
+	BarbarianEmblemRPG: {
+		DisplayName: 野蛮人徽章
+		Tooltip: ""
+	}
+
+	BloodMageEmblemRPG: {
+		DisplayName: 血法师徽章
+		Tooltip: ""
+	}
+
+	MageEmblemRPG: {
+		DisplayName: 法师徽章
+		Tooltip: ""
+	}
+
+	NinjaEmblemRPG: {
+		DisplayName: 忍者徽章
+		Tooltip: ""
+	}
+
+	PaladinEmblemRPG: {
+		DisplayName: 圣骑士徽章
+		Tooltip: ""
+	}
+
+	PapyrusStatus: {
+		DisplayName: 状态卷轴
+		Tooltip: 展示各项属性
+	}
+
+	ShooterEmblemRPG: {
+		DisplayName: 射手徽章
+		Tooltip: ""
+	}
+
+	SummonerEmblemRPG: {
+		DisplayName: 召唤师徽章
+		Tooltip: ""
+	}
+
+	TankEmblemRPG: {
+		DisplayName: 坦克徽章
+		Tooltip: ""
+	}
+
+	WarriorEmblemRPG: {
+		DisplayName: 战士徽章
+		Tooltip: ""
+	}
+
+	WitchEmblemRPG: {
+		DisplayName: 巫师徽章
+		Tooltip: ""
+	}
+
+	StartBag: {
+		DisplayName: 职业徽章包
+		Tooltip:
+			'''
+			可以制作各种职业徽章
+			[c/E73F32:请注意：职业徽章中的数值计算方法并不准确]
+			[c/E73F32:其计算方法一部分来源于TerraRPG的官方Discord，一部分为汉化作者测试得出]
+			'''
+	}
+
+	FixedXPPotion: {
+		DisplayName: Fixed XP Potion
+		Tooltip: ""
+	}
+
+	FixedXPPotion2: {
+		DisplayName: Fixed X P Potion2
+		Tooltip: ""
+	}
+
+	ADMIN_POTION: {
+		DisplayName: A D M I N_ P O T I O N
+		Tooltip: ""
+	}
+}
+
+TankEmblemRPG: {
+	Def+: 防御提升[c/888888:(5+0.2*等级)]
+	KnockImu: 免疫击退
+	MaxHP+: 最大生命值提升[c/888888:(2*等级)]
+	DamageReduc: 伤害减免提升[c/888888:(0.1*等级)]
+	MoveSp-50%: 移动速度降低50%
+	And&: 并且最大防御提升[c/888888:(0.1*等级)]
+	%MDef: %
+	AB1: 获得强力荆棘效果，伤害随等级提升
+	AB2: 移动速度额外降低50%，但每秒恢复​[c/888888:(1*等级)]
+	AB22: 点生命
+	AB3: 进入无敌状态
+}
+
+ShooterEmblemRPG: {
+	Damage+: 远程伤害提升[c/888888:(1+0.2*等级)]
+	20Bullet: 20%几率不消耗弹药
+	BulletDamage: 子弹类武器伤害额外提升[c/888888:(1+0.2*等级)]
+	ScopeVision: 获得瞄准视野（连续按“↓”3次激活）
+	-15Endurance: 受到伤害增加15%
+	AB1: 每秒有1发子弹会短暂冻结目标
+	AB2: 大幅降低弹药消耗概率
+	AB3: 远程攻击射速提升[c/888888:(1+5*等级)]
+	AB33: %，但会被固定在原地
+}
+
+SummonerEmblemRPG: {
+	MaxMinion: 召唤物上限增加[c/888888:(1+0.1*等级)]
+	SummonDamage: 召唤伤害提升[c/888888:(1+0.5*等级)]
+	WhipRange: 辫子范围扩大[c/888888:(3*等级)]
+	MaxMana: 最大魔力值提升[c/888888:(2*等级)]
+	-25Life: 最大生命值减少15%
+	AB1: 武器自动挥舞，鞭子范围和攻击速度提升[c/888888:(2*等级)]
+	AB2: 每5秒获得[c/888888:(0.5*召唤物数量)]
+	AB22: 秒无敌时间
+	AB3: 获得[c/888888:(1*召唤物数量)]
+	AB33: 防御力和生命恢复
+}
+
+WarriorEmblemRPG: {
+	MeleeDamage: 近战伤害提升[c/888888:(1+0.5*等级)]
+	Defense+: 防御提升[c/888888:(2+0.2*等级)]
+	Life+: 最大生命值提升[c/888888:(10+1*等级)]
+	DontDamage: 只能造成近战伤害
+	AB1: 击中的敌人麻痹10秒（同时仅生效一个目标）
+	AB2: 使受击敌人混乱5秒，每10秒降低其
+	AB22: 点防御
+	AB3: 每次受击提升10%近战伤害，每次攻击提升0.5%近战伤害
+}
+
+MageEmblemRPG: {
+	MagicDamage: 魔法伤害提升[c/888888:(1+0.5*等级)]
+	ManaDelay: 随等级提升缩短魔力恢复延迟时间
+	ManaCost: 魔力消耗降低[c/888888:(1+0.1*等级)]
+	ManaMax: 最大魔力值提升[c/888888:(20+4*等级)]
+	-25Life: 最大生命值降低15%
+	AB1: 当消耗魔力时, 额外消耗[c/888888:(0.5*等级)]
+	AB11: 魔力来恢复[c/888888:(0.2*等级)]
+	AB111: 生命
+	AB2: 每击杀一个敌人，恢复[c/888888:(1*等级)]
+	AB22: 魔力
+	AB3: 每5秒你的下一次魔法攻击造成10倍伤害
+}
+
+NinjaEmblemRPG: {
+	Dash: 获得冲刺能力，等级提升时冲刺冷却略微缩短
+	Move+AtkSPeed: 移动速度和攻击速度提升​​[c/888888:(1*等级)]
+	AtkCrit+: 近战和投掷武器获得​暴击率加成​[c/888888:(0.25*等级)]
+	AtkCrit++: %
+	DefHalf: 防御力减半
+	AB1: 释放烟雾掩护身形，并传送至准星所在位置，冷却时间​[c/888888:(​​60 - 0.5*等级)]秒​​ 最低冷却时间5秒
+	AB2: 进入隐身状态，敌人难以察觉你的位置
+	AB3: 近战和投掷武器伤害提升，暴击率额外提升[c/888888:(0.5*等级)]
+}
+
+BloodMageEmblemRPG: {
+	BloodHeal: 使用魔法击败敌人时，偷取其[c/888888:(1*等级)]
+	BloodHeal2: % 最大生命
+	MagicDamage: 每拥有10点最大生命值，魔法伤害提升1%，当前+
+	MaxMana: 最大魔力值提升[c/888888:(20+2*等级)]
+	-30Life: 最大生命值降低25%
+	AB1: 击杀敌人时治疗效果翻倍
+	AB2: 每秒消耗
+	AB22: 点生命，恢复[c/888888:(0.5*等级)]
+	AB222: 魔力
+	AB3: 最大生命值提升为原来的[c/888888:(1+0.2*等级)]倍，当前倍数
+}
+
+PaladinEmblemRPG: {
+	MaxMana: 最大魔力值提升[c/888888:(10+1*等级)]
+	Melee+Magic: 近战与魔法伤害提升[c/888888:(1+0.5*等级)]
+	DefMag: 获得基于最大魔力值的防御加成[c/888888:(0.1*魔力值)]
+	Endurance: 伤害减免提升
+	LowManaRegen: 魔力恢复速度大幅降低
+	AB1: 消耗当前全部魔力值，立即治疗等同于消耗魔力值的生命值：
+	AB11: 。
+	AB2: 将当前魔力值全部转化为防御力：
+	AB22: (转换比例10:1)。
+	AB3: 消耗全部最大魔力值，使最大生命值翻倍并每秒恢复5点魔力
+	NoMana: 魔力不满!
+	LifeFull: 生命值满
+}
+
+BarbarianEmblemRPG: {
+	MaxLife: 最大生命值提升[c/888888:(10*等级)]
+	MeleeDamage: 近战武器伤害提升[c/888888:(1+1*等级)]
+	LifeRegen: 生命恢复速度提升[c/888888:(1*等级)]
+	LifeRegen2: 每秒
+	MoreHitSec: 受到攻击时，所有技能效果持续时间延长0.5秒
+	-50Endu: 受到的伤害提升50%
+	AB1: 跳跃高度、下落速度和移动速度提升[c/888888:(0.5*等级)]
+	AB11: 并且免疫跌落伤害
+	AB2: 攻速提升[c/888888:(5*等级)]
+	AB3: 每损失1%生命，获得1%伤害减免
+}
+
+Config: {
+	XPBase: {
+		Label: 所需经验
+		Tooltip:
+			'''
+			定义了基础的升级所需经验
+			(Default: 150)
+			'''
+	}
+}
+
+Buffs: {
+	Skil01CoolDownDeBuff: {
+		DisplayName: 1技能 冷却
+		Description: 你无法使用你的 1技能
+	}
+
+	Skil02CoolDownDeBuff: {
+		DisplayName: 2技能 冷却
+		Description: 你无法使用你的 2技能
+	}
+
+	Skil03CoolDownDeBuff: {
+		DisplayName: 3技能 冷却
+		Description: 你无法使用你的 3技能
+	}
+
+	XPFixed: {
+		DisplayName: XP Fixed
+		Description: Very fast
+	}
+
+	WarriorHitDebuff: {
+		DisplayName: Warrior Hit Debuff
+		Description: Mods.TerraRPG.Buffs.WarriorHitDebuff.Description
+	}
+
+	WarrriorStopEnemy: {
+		DisplayName: Warrrior Stop Enemy
+		Description: Mods.TerraRPG.Buffs.WarrriorStopEnemy.Description
+	}
+
+	WarrriorConfuseEnemy: {
+		DisplayName: Warrrior Confuse Enemy
+		Description: Mods.TerraRPG.Buffs.WarrriorConfuseEnemy.Description
+	}
+}
+
+#General
+
+ClasseLevel: 等级:
+Duration: 持续:
+Cooldown: 冷却:
+1Minute: 1 分钟
+3Minute: 3 分钟
+5Minute: 5 分钟
+Secs: 秒钟
+ActualXP: 当前经验:
+NextXP: 升级所需经验:
+FSK1: 技能 1º:
+SSK2: 技能 2º:
+TSK3: 技能 3º:
+Insta: 瞬间
+AB1ON: 1技能 启动!
+AB2ON: 2技能 启动!
+AB3ON: 3技能 启动!
+AB1READY: 1技能 已就绪!
+AB2READY: 2技能 已就绪!
+AB3READY: 3技能 已就绪!
+AB1OUT: 1技能 结束!
+AB2OUT: 2技能 结束!
+AB3OUT: 3技能 结束!
+ScopeVisionesON: 瞄准视野 启动！
+ScopeVisionesOFF: 瞄准视野 关闭!
+
+Configs: {
+	TerraSConfig: {
+		DisplayName: TerraRPG 经验设置
+
+		EnableSummonerRecipe: {
+			Label: Enable Summoner Recipe
+			Tooltip: ""
+		}
+	}
+}
+
+JustSay_Class: Class
+JustSay_Artefact: Artefact
