@@ -1,6 +1,5 @@
 自用的TerraRPG汉化mod，最近在玩这个mod，随着本体的更新，汉化内容部分失效，自己只好先来做一个了。
 
-关于mod本体的信息请查看[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2829634283
-TerraRPG [/url]
+
 其中部分数值计算的公式会有问题。
 任何问题都可以在下面留言。

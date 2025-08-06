@@ -1,6 +1,6 @@
 displayName = TerraRPG汉化
 author = Levon
-version = 8.0.3.0
+version = 8.0.3.2
 modReferences = TerraRPG
 translationMod = true
 side = Client

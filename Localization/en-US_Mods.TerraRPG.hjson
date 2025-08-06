@@ -148,6 +148,8 @@ WarriorEmblemRPG: {
 	AB2: Confuse a hit enemy for 5 seconds and reduce its defense by
 	AB22: each 10 seconds
 	AB3: Every hit you receive will increase +10% of melee damage and every hit you deal will increase +0.5% of melee damage
+	DamageSpeed+: Attack speed increased by
+	AB11: % for 2 seconds
 }
 
 MageEmblemRPG: {
@@ -162,6 +164,7 @@ MageEmblemRPG: {
 	AB2: Every enemy killed regen +
 	AB22: of mana
 	AB3: Each 5 seconds your next magic damage will deal 10X more damage
+	AB33: % of damage
 }
 
 NinjaEmblemRPG: {
@@ -261,6 +264,11 @@ Buffs: {
 	WarrriorConfuseEnemy: {
 		DisplayName: Warrrior Confuse Enemy
 		Description: Mods.TerraRPG.Buffs.WarrriorConfuseEnemy.Description
+	}
+
+	FreezeEnemy: {
+		DisplayName: Freeze Enemy
+		Description: Mods.TerraRPG.Buffs.FreezeEnemy.Description
 	}
 }
 

@@ -84,8 +84,6 @@ Items: {
 		Tooltip:
 			'''
 			可以制作各种职业徽章
-			[c/E73F32:请注意：职业徽章中的数值计算方法并不准确]
-			[c/E73F32:其计算方法一部分来源于TerraRPG的官方Discord，一部分为汉化作者测试得出]
 			'''
 	}
 
@@ -127,7 +125,7 @@ ShooterEmblemRPG: {
 	-15Endurance: 受到伤害增加15%
 	AB1: 每秒有1发子弹会短暂冻结目标
 	AB2: 大幅降低弹药消耗概率
-	AB3: 远程攻击射速提升[c/888888:(1+5*等级)]
+	AB3: 远程攻击射速提升[c/888888:(1+0.5*等级)]
 	AB33: %，但会被固定在原地
 }
 
@@ -146,12 +144,14 @@ SummonerEmblemRPG: {
 
 WarriorEmblemRPG: {
 	MeleeDamage: 近战伤害提升[c/888888:(1+0.5*等级)]
+	DamageSpeed+: 攻击速度提升
 	Defense+: 防御提升[c/888888:(2+0.2*等级)]
 	Life+: 最大生命值提升[c/888888:(10+1*等级)]
 	DontDamage: 只能造成近战伤害
-	AB1: 击中的敌人麻痹10秒（同时仅生效一个目标）
-	AB2: 使受击敌人混乱5秒，每10秒降低其
-	AB22: 点防御
+	AB1: 每次攻击都会使敌人麻痹，失去所有免疫效果，并且如果目标不是Boss，还会使其防御和伤害各减少
+	AB11: % 持续2秒钟
+	AB2: 你造成的每次攻击都会额外造成
+	AB22: 点伤害。
 	AB3: 每次受击提升10%近战伤害，每次攻击提升0.5%近战伤害
 }
 
@@ -161,12 +161,13 @@ MageEmblemRPG: {
 	ManaCost: 魔力消耗降低[c/888888:(1+0.1*等级)]
 	ManaMax: 最大魔力值提升[c/888888:(20+4*等级)]
 	-25Life: 最大生命值降低15%
-	AB1: 当消耗魔力时, 额外消耗[c/888888:(0.5*等级)]
-	AB11: 魔力来恢复[c/888888:(0.2*等级)]
-	AB111: 生命
+	AB1: 所消耗魔力的
+	AB11: 会恢复
+	AB111: 点生命
 	AB2: 每击杀一个敌人，恢复[c/888888:(1*等级)]
 	AB22: 魔力
-	AB3: 每5秒你的下一次魔法攻击造成10倍伤害
+	AB3: 每10次攻击的下一次魔法攻击造成[c/888888:(1+ 0.01*等级)]
+	AB33: % 倍伤害
 }
 
 NinjaEmblemRPG: {
@@ -201,8 +202,8 @@ PaladinEmblemRPG: {
 	LowManaRegen: 魔力恢复速度大幅降低
 	AB1: 消耗当前全部魔力值，立即治疗等同于消耗魔力值的生命值：
 	AB11: 。
-	AB2: 将当前魔力值全部转化为防御力：
-	AB22: (转换比例10:1)。
+	AB2: 将当前魔力值全部转化为防御力[c/888888:(0.1*魔力值)]：
+	AB22: 。
 	AB3: 消耗全部最大魔力值，使最大生命值翻倍并每秒恢复5点魔力
 	NoMana: 魔力不满!
 	LifeFull: 生命值满
@@ -215,7 +216,7 @@ BarbarianEmblemRPG: {
 	LifeRegen2: 每秒
 	MoreHitSec: 受到攻击时，所有技能效果持续时间延长0.5秒
 	-50Endu: 受到的伤害提升50%
-	AB1: 跳跃高度、下落速度和移动速度提升[c/888888:(0.5*等级)]
+	AB1: 免疫所有异常，跳跃高度、下落速度和移动速度提升[c/888888:(0.5*等级)]
 	AB11: 并且免疫跌落伤害
 	AB2: 攻速提升[c/888888:(5*等级)]
 	AB3: 每损失1%生命，获得1%伤害减免
@@ -266,6 +267,11 @@ Buffs: {
 	WarrriorConfuseEnemy: {
 		DisplayName: Warrrior Confuse Enemy
 		Description: Mods.TerraRPG.Buffs.WarrriorConfuseEnemy.Description
+	}
+
+	FreezeEnemy: {
+		// DisplayName: Freeze Enemy
+		// Description: Mods.TerraRPG.Buffs.FreezeEnemy.Description
 	}
 }
 
