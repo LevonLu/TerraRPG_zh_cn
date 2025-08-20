@@ -98,6 +98,11 @@ Items: {
 		DisplayName: A D M I N_ P O T I O N
 		Tooltip: ""
 	}
+
+	MinerEmblemRPG: {
+		DisplayName: Miner Emblem
+		Tooltip: ""
+	}
 }
 
 TankEmblemRPG: {
@@ -150,6 +155,7 @@ WarriorEmblemRPG: {
 	AB3: Every hit you receive will increase +10% of melee damage and every hit you deal will increase +0.5% of melee damage
 	DamageSpeed+: Attack speed increased by
 	AB11: % for 2 seconds
+	AB33: of life
 }
 
 MageEmblemRPG: {
@@ -270,6 +276,11 @@ Buffs: {
 		DisplayName: Freeze Enemy
 		Description: Mods.TerraRPG.Buffs.FreezeEnemy.Description
 	}
+
+	WitcherDebuffer: {
+		DisplayName: Witcher Debuffer
+		Description: Mods.TerraRPG.Buffs.WitcherDebuffer.Description
+	}
 }
 
 #General
@@ -312,3 +323,17 @@ Configs: {
 
 JustSay_Class: Class
 JustSay_Artefact: Artefact
+
+MinerEmblemRPG: {
+	PickPower: Increase the pickaxe power by
+	PickSpeed: Increase pick speed by
+	PickRange: Range for pickaxe increased by
+	Blocks: blocks
+	BurnOnSon: Under sun light you start to burn
+	AB1: Receive spelunker vision and each 10 seconds produce
+	AB11: bombs
+	AB2: Mine 3 blocks at same time
+	AB3: Damage increased by
+	AB33: and more
+	AB333: when deeper into depth and holding a pickaxe
+}

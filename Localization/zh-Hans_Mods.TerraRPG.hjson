@@ -98,6 +98,11 @@ Items: {
 		DisplayName: A D M I N_ P O T I O N
 		Tooltip: ""
 	}
+
+	MinerEmblemRPG: {
+		DisplayName: 矿工徽章
+		// Tooltip: ""
+	}
 }
 
 TankEmblemRPG: {
@@ -141,15 +146,16 @@ SummonerEmblemRPG: {
 
 WarriorEmblemRPG: {
 	MeleeDamage: 近战伤害提升
-	// Defense+: Defense increased by
+	Defense+: 防御提升
 	Life+: 最大生命值提升
 	DontDamage: 只能造成近战伤害
-	AB1: 每次攻击都会使敌人麻痹，失去所有免疫效果，并且如果目标不是Boss，还会使其防御和伤害各减少
-	AB2: 你造成的每次攻击都会额外造成
-	AB22: 点伤害。
-	AB3: 每次受击提升10%近战伤害，每次攻击提升0.5%近战伤害
+	AB1: 你命中的敌人会被麻痹10秒，一次只能对一个敌人生效
+	AB2: 每隔10秒使命中的敌人混乱5秒，并降低其防御力
+	AB22: .
+	AB3: 每次受击提升10%近战伤害，每次攻击命中提升0.5%近战伤害
 	DamageSpeed+: 攻击速度提升
-	AB11: % 持续2秒钟
+	AB11: % 持续2秒钟(不明意义的语句)
+	AB33: 点生命值
 }
 
 MageEmblemRPG: {
@@ -158,12 +164,12 @@ MageEmblemRPG: {
 	ManaCost: 魔力消耗降低
 	ManaMax: 最大魔力值提升
 	-25Life: 最大生命值降低15%
-	AB1: 所消耗魔力的
-	AB11: 会恢复
+	AB1: 每次消耗魔力时，额外消耗
+	AB11: 点魔力来恢复生命
 	AB111: 点生命
 	AB2: 每击杀一个敌人，恢复
 	AB22: 魔力
-	AB3: 每10次攻击的下一次魔法攻击造成
+	AB3: 每5次攻击的下一次魔法攻击造成
 	AB33: % 倍伤害
 }
 
@@ -213,7 +219,7 @@ BarbarianEmblemRPG: {
 	LifeRegen2: 每秒
 	MoreHitSec: 受到攻击时，所有技能效果持续时间延长0.5秒
 	-50Endu: 受到的伤害提升50%
-	AB1: 免疫所有异常，跳跃高度、下落速度和移动速度提升
+	AB1: 跳跃高度、下落速度和移动速度提升
 	AB11: 并且免疫跌落伤害
 	AB2: 攻速提升
 	AB3: 每损失1%生命，获得1%伤害减免
@@ -270,6 +276,11 @@ Buffs: {
 		// DisplayName: Freeze Enemy
 		// Description: Mods.TerraRPG.Buffs.FreezeEnemy.Description
 	}
+
+	WitcherDebuffer: {
+		DisplayName: 巫师异常
+		// Description: Mods.TerraRPG.Buffs.WitcherDebuffer.Description
+	}
 }
 
 #General
@@ -312,3 +323,17 @@ Configs: {
 
 JustSay_Class: Class
 JustSay_Artefact: Artefact
+
+MinerEmblemRPG: {
+	PickPower: 镐力提高
+	PickSpeed: 挖掘速度提高
+	PickRange: 镐范围增加
+	Blocks: 块
+	BurnOnSon: 在日光下你会被灼烧
+	AB1: 获得洞穴探险药水效果并且每10秒产生
+	AB11: 个雷管
+	AB2: 同时挖掘3个方块
+	AB3: 伤害提升
+	AB33: ，在较深地下且手持镐时额外提升
+	AB333: (越深提升越多)
+}
